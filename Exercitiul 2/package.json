@@ -1,0 +1,23 @@
+{
+  "name": "seminar-9-tehnologii-web",
+  "version": "1.0.0",
+  "description": "",
+  "main": "exercitiul5index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon exercitiul5index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "sequelize": "^6.37.7",
+    "sqlite3": "^5.1.7"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.15",
+    "supervisor": "^0.12.0"
+  }
+}
